@@ -1,0 +1,12 @@
+{
+  "name": "shopping-bag-sass-bem",
+  "version": "1.0.0",
+  "description": "Shopping Bag page using SASS and BEM methodology",
+  "scripts": {
+    "sass": "sass scss/main.scss styles.css --watch",
+    "build:sass": "sass scss/main.scss styles.css --style=compressed"
+  },
+  "devDependencies": {
+    "sass": "^1.93.3"
+  }
+}

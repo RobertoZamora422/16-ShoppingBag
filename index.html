@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Moody Studio | Shopping Bag</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="header__top container">
+      <a class="header__brand" href="#">MOODY STUDIO</a>
+
+      <div class="header__actions" aria-label="Header actions">
+        <button class="header__action" aria-label="Search">
+          <svg viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-4.5-4.5"></path>
+          </svg>
+        </button>
+
+        <button class="header__action" aria-label="Account">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="4"></circle>
+            <path d="M4 21c1.7-4 14.3-4 16 0"></path>
+          </svg>
+        </button>
+
+        <button class="header__action header__action--bag" aria-label="Shopping bag">
+          <svg viewBox="0 0 24 24">
+            <path d="M6 8h12l1 13H5L6 8z"></path>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="header__badge">2</span>
+        </button>
+
+        <button class="header__action" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24">
+            <path d="M20.8 5.6c-1.6-1.8-4.4-1.8-6 0L12 8.4 9.2 5.6c-1.6-1.8-4.4-1.8-6 0-1.7 1.9-1.6 4.8.2 6.6L12 21l8.6-8.8c1.8-1.8 1.9-4.7.2-6.6z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="nav__link" href="#">Home</a>
+      <a class="nav__link" href="#">Store</a>
+      <a class="nav__link" href="#">Accessories</a>
+      <a class="nav__link" href="#">Brand</a>
+      <a class="nav__link" href="#">Pages</a>
+      <a class="nav__link" href="#">About Us</a>
+      <a class="nav__link" href="#">News</a>
+      <a class="nav__link" href="#">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-heading container">
+      <p class="page-heading__breadcrumb">homepage / shopping bag</p>
+      <h1 class="page-heading__title">Shopping Bag</h1>
+    </section>
+
+    <section class="bag container">
+      <div class="bag__content">
+        <article class="bag-item">
+          <img class="bag-item__image" src="assets/checked-duvet-cart.png" alt="Checked duvet cover set" />
+
+          <div class="bag-item__body">
+            <h2 class="bag-item__title">Checked Duvet Cover Set</h2>
+            <strong class="bag-item__price">39.99 $</strong>
+
+            <dl class="bag-item__details">
+              <div class="bag-item__detail">
+                <dt>Art. No.:</dt>
+                <dd>54637253</dd>
+              </div>
+              <div class="bag-item__detail">
+                <dt>Size:</dt>
+                <dd>21*45</dd>
+              </div>
+              <div class="bag-item__detail">
+                <dt>Color:</dt>
+                <dd>Mint</dd>
+              </div>
+              <div class="bag-item__detail">
+                <dt>Total:</dt>
+                <dd>39.99</dd>
+              </div>
+            </dl>
+
+            <div class="bag-item__actions">
+              <button class="bag-item__wishlist" aria-label="Add to wishlist">♡</button>
+
+              <select class="bag-item__quantity" aria-label="Quantity for Checked Duvet Cover Set">
+                <option selected>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="bag-item__remove" aria-label="Remove product">×</button>
+        </article>
+
+        <article class="bag-item">
+          <img class="bag-item__image" src="assets/tasseled-throw-cart.png" alt="Tasseled throw" />
+
+          <div class="bag-item__body">
+            <h2 class="bag-item__title">Tasseled Throw</h2>
+            <strong class="bag-item__price">42.99 $</strong>
+
+            <dl class="bag-item__details">
+              <div class="bag-item__detail">
+                <dt>Art. No.:</dt>
+                <dd>54635486</dd>
+              </div>
+              <div class="bag-item__detail">
+                <dt>Size:</dt>
+                <dd>45*64</dd>
+              </div>
+              <div class="bag-item__detail">
+                <dt>Color:</dt>
+                <dd>Beige</dd>
+              </div>
+              <div class="bag-item__detail">
+                <dt>Total:</dt>
+                <dd>42.99</dd>
+              </div>
+            </dl>
+
+            <div class="bag-item__actions">
+              <button class="bag-item__wishlist" aria-label="Add to wishlist">♡</button>
+
+              <select class="bag-item__quantity" aria-label="Quantity for Tasseled Throw">
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option selected>4</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="bag-item__remove" aria-label="Remove product">×</button>
+        </article>
+
+        <div class="bag__total">
+          <span>Total</span>
+          <strong>82.98 $</strong>
+        </div>
+      </div>
+
+      <aside class="summary" aria-label="Order summary">
+        <form class="summary__form">
+          <label class="summary__label" for="discount">Add a discount code</label>
+
+          <div class="summary__discount">
+            <input class="summary__input" id="discount" type="text" />
+            <button class="summary__add" type="button">Add</button>
+          </div>
+        </form>
+
+        <p class="summary__text">Log in to use your member offers.</p>
+
+        <button class="summary__login" type="button">Log in</button>
+
+        <div class="summary__values">
+          <div class="summary__row">
+            <span>Order value:</span>
+            <strong>82.98 $</strong>
+          </div>
+
+          <div class="summary__row">
+            <span>Shipping:</span>
+            <strong>0.0 $</strong>
+          </div>
+
+          <div class="summary__row summary__row--total">
+            <span>Total</span>
+            <strong>82.98 $</strong>
+          </div>
+        </div>
+
+        <button class="summary__checkout" type="button">Continue to checkout</button>
+      </aside>
+    </section>
+
+    <section class="recommendations container">
+      <h2 class="recommendations__title">Also You May Buy</h2>
+
+      <button class="recommendations__arrow recommendations__arrow--left" aria-label="Previous product">‹</button>
+
+      <div class="recommendations__grid">
+        <article class="product-card">
+          <img class="product-card__image" src="assets/flannel-duvet-cover.png" alt="Flannel duvet cover set" />
+          <div class = "test">
+            <h3 class="product-card__title">Flannel Duvet Cover Set</h3>
+            <strong class="product-card__price">30$</strong>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img class="product-card__image" src="assets/ribbed-wool-throw.png" alt="Ribbed wool-blend throw" />
+          <h3 class="product-card__title">Ribbed Wool-blend Throw</h3>
+          <div class="product-card__colors">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <strong class="product-card__price">30$</strong>
+        </article>
+
+        <article class="product-card">
+          <img class="product-card__image" src="assets/fitted-cotton-sheet.png" alt="Fitted cotton sheet" />
+          <h3 class="product-card__title">Fitted Cotton Sheet</h3>
+          <div class="product-card__colors">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <strong class="product-card__price">30$</strong>
+        </article>
+
+        <article class="product-card">
+          <img class="product-card__image" src="assets/washed-linen-pillowcase.png" alt="Washed linen pillowcase" />
+          <h3 class="product-card__title">Washed Linen Pillowcase</h3>
+          <div class="product-card__colors">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <strong class="product-card__price">30$</strong>
+        </article>
+      </div>
+
+      <button class="recommendations__arrow recommendations__arrow--right" aria-label="Next product">›</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__content container">
+      <section class="footer__brand">
+        <h2 class="footer__title">Urban Outfitters</h2>
+
+        <p class="footer__description">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.
+        </p>
+
+        <address class="footer__address">
+          121 King Street, Melbourne 3000<br />
+          +61 3 8376 6284<br />
+          contact@urbanoutfitters.com
+        </address>
+
+        <div class="footer__socials" aria-label="Social networks">
+          <a href="#">f</a>
+          <a href="#">t</a>
+          <a href="#">◎</a>
+          <a href="#">▶</a>
+        </div>
+      </section>
+
+      <section class="footer__column">
+        <h3 class="footer__subtitle">Shopping</h3>
+        <a class="footer__link" href="#">Your cart</a>
+        <a class="footer__link" href="#">Your orders</a>
+        <a class="footer__link" href="#">Compared items</a>
+        <a class="footer__link" href="#">Wishlist items</a>
+        <a class="footer__link" href="#">Shipping detail</a>
+      </section>
+
+      <section class="footer__column">
+        <h3 class="footer__subtitle">More Link</h3>
+        <a class="footer__link" href="#">Blog</a>
+        <a class="footer__link" href="#">Gift Center</a>
+        <a class="footer__link" href="#">Buying Guides</a>
+        <a class="footer__link" href="#">New Arrivals</a>
+        <a class="footer__link" href="#">Clearance</a>
+      </section>
+
+      <section class="footer__blog">
+        <h3 class="footer__subtitle">From The Blog</h3>
+
+        <article class="footer__post">
+          <time class="footer__date">26 <span>May</span></time>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <small>3 comments</small>
+        </article>
+
+        <article class="footer__post">
+          <time class="footer__date">27 <span>May</span></time>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          <small>3 comments</small>
+        </article>
+      </section>
+    </div>
+
+    <div class="footer__copyright">
+      Urban Outfitters © – All rights reserved
+    </div>
+  </footer>
+</body>
+</html>
